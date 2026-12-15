@@ -32,16 +32,34 @@ This part is different for the two.
 4. Provide the path to the downloaded image and choose Debian 13 as the OS you're installing.
 5. Choose RAM size
    - Minimum: 4GB
-   - Recomended: at least 8GB
+   - Recommended: at least 8GB
 6. Choose the number of CPUs
-   - Recomended: at least 4.
+   - Recommended: at least 4.
+   - Can run on less
 7. On next page name the VM as you wish and leave the network set to default NAT or change to NAT if not there by default.
    - Because of the policies of the school where I teach it has to be NAT. However, if you're not using it in this school, other options shouldn't do anything bad. Just make sure the VM has connection to the internet if you want to use it to the full potential.
 8. Finish and run the VM. Everything should work.
 
-#### VMware
+#### VMware (Workstation PRO 17)
 1. Download the [vmdk image file (10GB)](https://sspbrno-my.sharepoint.com/:u:/g/personal/filip_cernak_purkynka_cz1/IQDhP4xU7k4qRKHl143TPCg4AZrNokgPGVHJZefs96yKajU?e=osAlRl).
-2. TODO
+2. In VMware click on Create a New Virtual Machine.
+3. Choose custom (advanced) configuration.
+4. For hardware compatibility you can leave default (something like Workstation 17.5 or later).
+5. Next choose "I will install the operating system later."
+6. On the next page choose Linux and Debian 13.x 64-bit (or Debian 12.x 64-bit if there isn't op   - Can run on lesstion for 13).
+7. On the next page choose location and name.
+8. On the next page choose number of procesors/procesor cores.
+   - Recommended: at least 4.
+   - Can run on less
+9. On the next page choose the amount of RAM.
+   - Minimum: 4GB
+   - Recommended: at least 8GB
+10. On the next page choose the NAT option.
+   - Because of the policies of the school where I teach it has to be NAT. However, if you're not using it in this school, other options shouldn't do anything bad. Just make sure the VM has connection to the internet if you want to use it to the full potential.
+11. On the next page leave recommended SCSI Controller. The same for next page, leave the disk type as SCSI.
+12. On the next page choose "Use an existing virtual disk" and press next.
+13. For existing disk file choose the downloaded image and press next.
+14. Finish and run the VM. Everything should work.
 
 ### 2. Login
 Username: student  
