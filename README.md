@@ -15,8 +15,6 @@ You can setup my already existing image one or build your own.
 
 - Inside GNS3 there are prepared Mikrotik CHR and custom docker templates for Linux based client PC, server and router.
   - For more about the Docker images see [NahodnejOtaku/GNS3-learning-containers](https://github.com/NahodnejOtaku/GNS3-learning-containers)
-
-  - $\color{red}\textsf{The custom python software is currently in Czech}$
 - There is also a setup script for "ISPs" and "Internet" node inside GNS3 using them
   - More in [Lab ISPs](Lab-ISPs.md)
 - Full software list will be added.
@@ -28,7 +26,7 @@ There are currently two platforms fully supported: VMM (QEMU/KVM) and VMware. Yo
 This part is different for the two.
 
 #### VMM - QEMU/KVM
-1. Download the [qcow2 image file (10GB)](https://sspbrno-my.sharepoint.com/:u:/g/personal/filip_cernak_purkynka_cz1/IQDhFUqlWxkDT4ncZ5dy2gS6AchMRGQg9paWyzFOCNoUeFk?e=2gO3TO).
+1. Download the [qcow2 image file (3.7GB)](https://sspbrno-my.sharepoint.com/:u:/g/personal/filip_cernak_purkynka_cz1/IQBG3_4AJdlwTI0LfFUVLRDAAdi5tWfOo1aPCZfwjH5AY9s?e=d8qbFC).
 2. In Virtual Machine Manager click on Create a new virtual machine.
 3. Select import existing disk image.
 4. Provide the path to the downloaded image and choose Debian 13 as the OS you're installing.
