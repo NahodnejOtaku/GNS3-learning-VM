@@ -55,7 +55,7 @@ This part is different for the two.
    - Minimum: 4GB
    - Recommended: at least 8GB
 10. On the next page choose the NAT option.
-   - Because of the policies of the school where I teach it has to be NAT. However, if you're not using it in this school, other options shouldn't do anything bad. Just make sure the VM has connection to the internet if you want to use it to the full potential.
+    - Because of the policies of the school where I teach it has to be NAT. However, if you're not using it in this school, other options shouldn't do anything bad. Just make sure the VM has connection to the internet if you want to use it to the full potential.
 11. On the next page leave recommended SCSI Controller. The same for next page, leave the disk type as SCSI.
 12. On the next page choose "Use an existing virtual disk" and press next.
 13. For existing disk file choose the downloaded image and press next.
@@ -70,7 +70,8 @@ This account is in sudoers.
 ### 3. Setup ISPs
 For working ISP simulation you (and Internet node) you have to use the setting script.
 
-$\color{orange}\textsf{You have to run this script only the first time or if your VM interface connected to the host changes.}$
+> [!NOTE]  
+> You have to run this script only the first time or if your VM interface connected to the host changes.
 
 1. Open terminal
    - It should be in home folder (~) by default.
