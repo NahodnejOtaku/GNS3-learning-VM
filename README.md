@@ -41,7 +41,7 @@ This part is different for the two.
 8. Finish and run the VM. Everything should work.
 
 #### VMware (Workstation PRO 17)
-1. Download the [vmdk image file (10GB)](https://sspbrno-my.sharepoint.com/:u:/g/personal/filip_cernak_purkynka_cz1/IQDhP4xU7k4qRKHl143TPCg4AZrNokgPGVHJZefs96yKajU?e=osAlRl).
+1. Download the [vmdk image file (8.5GB)](https://sspbrno-my.sharepoint.com/:u:/g/personal/filip_cernak_purkynka_cz1/IQBTqTpkRYWNTLphIEqrUXhWAUtrVnCh8oV6azIsxFruukw?e=9FWRpq).
 2. In VMware click on Create a New Virtual Machine.
 3. Choose custom (advanced) configuration.
 4. For hardware compatibility you can leave default (something like Workstation 17.5 or later).
