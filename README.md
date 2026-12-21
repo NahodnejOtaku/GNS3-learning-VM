@@ -1,5 +1,7 @@
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/D2A32CKYI4)
 
+[English](README.md) | [Čeština](README.cs.md)
+
 # GNS3 learning VM
 _VM for learning networks_
 
@@ -13,11 +15,16 @@ You can setup my already existing image one or build your own.
 
 - It contains GNS3 and VS code.
 
-- Inside GNS3 there are prepared Mikrotik CHR and custom docker templates for Linux based client PC, server and router.
-  - For more about the Docker images see [NahodnejOtaku/GNS3-learning-containers](https://github.com/NahodnejOtaku/GNS3-learning-containers)
-- There is also a setup script for "ISPs" and "Internet" node inside GNS3 using them
-  - More in [Lab ISPs](Lab-ISPs.md)
-- Full software list will be added.
+- Inside GNS3 there are prepared:
+  - Mikrotik CHR
+  - Custom docker templates for Linux based client PC, server and router.
+    - For more about the Docker images see [NahodnejOtaku/GNS3-learning-containers](https://github.com/NahodnejOtaku/GNS3-learning-containers)
+  - "Internet" node
+    - Using "ISPs" datailed in [Lab ISPs](Lab-ISPs.md)
+    
+- Home folder cointains the script to set up the "ISPs".
+
+Full software list will be added.
 
 ## Setup premade image
 There are currently two platforms fully supported: VMM (QEMU/KVM) and VMware. Your expirience with other methods can vary.
