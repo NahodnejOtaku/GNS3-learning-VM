@@ -23,6 +23,7 @@ You can setup my already existing image one or build your own.
     - Using "ISPs" datailed in [Lab ISPs](Lab-ISPs.md)
     
 - Home folder cointains the script to set up the "ISPs".
+  - [setup-gns3-isp.sh](setup-gns3-isp.sh)
 
 Full software list will be added.
 
@@ -53,7 +54,7 @@ This part is different for the two.
 3. Choose custom (advanced) configuration.
 4. For hardware compatibility you can leave default (something like Workstation 17.5 or later).
 5. Next choose "I will install the operating system later."
-6. On the next page choose Linux and Debian 13.x 64-bit (or Debian 12.x 64-bit if there isn't op   - Can run on lesstion for 13).
+6. On the next page choose Linux and Debian 13.x 64-bit (or Debian 12.x 64-bit if there isn't option for 13)
 7. On the next page choose location and name.
 8. On the next page choose number of procesors/procesor cores.
    - Recommended: at least 4.

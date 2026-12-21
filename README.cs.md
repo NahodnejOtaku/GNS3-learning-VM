@@ -24,6 +24,7 @@ Můžete použít můj již připravený obraz, nebo si vytvořit vlastní.
     - Více v [Poskytovatelé internetu v laboratoři](Lab-ISPs.cs.md).
 
 - V home adresáři se nachází skript pro nastavení fungování virtuálních poskytovatelů internetu.
+  - [setup-gns3-isp.sh](setup-gns3-isp.sh)
 
 Úplný seznam softwaru bude doplněn.
 
