@@ -21,7 +21,7 @@ Můžete použít můj již připravený obraz, nebo si vytvořit vlastní.
     - Více informací o obrazech Dockeru najdete v repozitáři [NahodnejOtaku/GNS3-learning-containers](https://github.com/NahodnejOtaku/GNS3-learning-containers).
   - "Internet"
     - Jedná se o uzel poskytující přístup k simulovaným poskytovatelům internetu.
-    - Více v [Poskytovatelé internetu v laboratoři](Lab-ISPs.md).
+    - Více v [Poskytovatelé internetu v laboratoři](Lab-ISPs.cs.md).
 
 - V home adresáři se nachází skript pro nastavení fungování virtuálních poskytovatelů internetu.
 
