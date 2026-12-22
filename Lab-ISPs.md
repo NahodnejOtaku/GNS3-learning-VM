@@ -2,12 +2,12 @@
 [English](Lab-ISPs.md) | [Čeština](Lab-ISPs.cs.md)
 
 ## What the ISP nodes do
-The **Internet** node in GNS3 connects a student's router to one of ten independently simulated Internet service providers (ISPs). Each port represents a different connection with its own addressing and traffic handling. In the lab, the ISPs provide WAN addressing and a default gateway, and, depending on the connection type, route an address block to the student's LAN or perform network address translation (NAT).
+The **Internet** node in GNS3 connects a student's router to one of ten independently simulated Internet service providers (ISPs). Each port represents a different connection with its own addressing and traffic handling. In the lab, the ISPs provide WAN addressing and a default gateway, and, depending on the connection type, route an address block to the student's LAN (public address simulation) or perform network address translation (NAT).
 
 ## How to read the table
 - **Port / node** identifies which port on the Internet node to connect and the name of the corresponding ISP interface in Debian.
 - **IPv4 and IPv6 WAN** describe the connection between the ISP and the student's router WAN interface. For each protocol, the ISP address and prefix length are listed first; this address acts as the default gateway (GW). The student's router address is listed next. The router receives its IPv4 address automatically via DHCPv4 and its IPv6 address via DHCPv6.
-- **Routed prefix** lists the address blocks the ISP routes to the student's LAN, or describes a special type of connection.
+- **Routed prefix** lists the address blocks the ISP routes to the student's LAN ("public" IP block), or describes a other type of connection and "public" IP address usage.
 
 ## Connection types
 - **Ports 1–3: WAN over private IPv4.** The router receives the private WAN address `10.250.x.2` and uses `10.250.x.1` as its gateway. The ISP also routes a separate IPv4 `/26` block and IPv6 `/48` block to the student's LAN. This lets students practise routing their own address blocks behind a router.

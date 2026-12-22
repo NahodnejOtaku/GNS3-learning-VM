@@ -2,12 +2,12 @@
 [English](Lab-ISPs.md) | [Čeština](Lab-ISPs.cs.md)
 
 ## K čemu uzly ISP slouží
-Uzel **Internet** v GNS3 připojuje studentský router k jednomu z deseti samostatně simulovaných poskytovatelů internetu (ISP). Každý port představuje jiné připojení s vlastní adresací a způsobem předávání provozu. ISP v laboratorním prostředí zajišťují adresaci WAN, výchozí bránu a podle varianty také směrování adresního rozsahu do studentské LAN nebo překlad adres (NAT).
+Uzel **Internet** v GNS3 připojuje studentský router k jednomu z deseti samostatně simulovaných poskytovatelů internetu (ISP). Každý port představuje jiné připojení s vlastní adresací a způsobem předávání provozu. ISP v laboratorním prostředí zajišťují adresaci WAN, výchozí bránu a podle varianty také směrování adresního rozsahu do studentské LAN (simulace veřejného rozsahu) nebo překlad adres (NAT).
 
 ## Jak číst tabulku
 - **Port / uzel** určuje, který port uzlu Internetu připojit a jak se jmenuje odpovídající rozhraní ISP v Debianu.
 - **IPv4 a IPv6 WAN** popisují spojení mezi ISP a WAN rozhraním studentského routeru. U každého protokolu je nejprve uvedena adresa ISP s délkou prefixu, která slouží jako výchozí brána (GW), a potom adresa studentského routeru. Router získává svou IPv4 adresu automaticky přes DHCPv4 a IPv6 adresu přes DHCPv6.
-- **Směrovaný rozsah** uvádí adresy, které ISP předává směrováním do LAN studenta, nebo popisuje zvláštní variantu připojení.
+- **Směrovaný rozsah** uvádí adresy, které ISP předává směrováním do LAN studenta (jeho "veřejný" rozsah), nebo popisuje jinou variantu připojení a veřejné adresy.
 
 ## Varianty připojení
 - **Porty 1–3: WAN přes privátní IPv4.** Router dostane na WAN privátní adresu `10.250.x.2` a jako bránu použije `10.250.x.1`. ISP navíc směruje do studentské LAN samostatný IPv4 blok `/26` a IPv6 blok `/48`. Student tak může procvičit směrování vlastních adresních rozsahů za routerem.
